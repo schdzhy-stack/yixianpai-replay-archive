@@ -1,0 +1,11 @@
+{
+  "id": "org.wendao.replayarchive",
+  "name": "战绩归档",
+  "version": "0.3.1",
+  "author": "WenDao",
+  "description": "可按开局天梯分归档已加载的全部公开战绩。archive.minRankScore 填 0、3000、4000 或 6000。原件含玩家信息，仅存本机。Ctrl+Alt+K 暂停或继续。",
+  "sdkVersion": ">=1.0.0 <2.0.0",
+  "entry": "plugins/WenDao.ReplayArchive.dll",
+  "entryType": "WenDao.ModMain",
+  "provides": { "hotkeys": ["Ctrl+Alt+J", "Ctrl+Alt+K"] }
+}
