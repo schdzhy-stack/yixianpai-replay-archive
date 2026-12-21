@@ -9,7 +9,7 @@ using WenDao;
 class Program
 {
     const string Id = "org.wendao.replayarchive";
-    const string Version = "0.3.1";
+    const string Version = "0.3.2";
     static void Check(bool ok, string msg) { if (!ok) throw new Exception(msg); }
     static Dictionary<string, object> Settings(bool yes, bool shared = false, bool yiwen = false, int floor = 0)
     {
